@@ -115,6 +115,26 @@ nigerian_dictionary = {
         "One": "Go'o",
         "Two": "Didi"
     }
+    "idoma":{ "Hello": "Jam waali",
+        "Thank you": "A jaaraama",
+        "Yes": "Eey",
+        "No": "Alaa",
+        "Water": "Ndiyam",
+        "Food": "Nyaamdu",
+        "House": "Suudu",
+        "Book": "Deftere",
+        "Child": "Suka",
+        "Mother": "Inna",
+        "Father": "Baaba",
+        "Sun": "Naange",
+        "Moon": "Lewru",
+        "Fire": "Yiite",
+        "Milk": "Kosam",
+        "Dog": "Rawandu",
+        "Come": "Ar",
+        "Go": "Yah",
+        "One": "Go'o",
+        "Two": "Didi"}
 }
 
 
